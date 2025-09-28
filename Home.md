@@ -1,5 +1,5 @@
 Welcome to the ats_clean_onion wiki!
-# ISO Technical Documentation – Applicant Tracking System (ATS) Module
+# Applicant Tracking System (ATS) Module
 
 ## 1. Scope and Purpose
 
