@@ -104,8 +104,6 @@ flowchart TD
 
 # Database & Schema Overview
 
-**DB Approach:** DB-first with SSDT as source-of-truth. Use .dacpac or migrations in pipeline.
-
 ### Entities (high-level)
 
 ```mermaid
